@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><Placemark><name>Faixa 1</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-57.272846,-9.685865,0
+              -57.271905,-9.678318,0
+              -57.203335,-9.658347,0
+              -57.204274,-9.665894,0
+              -57.272846,-9.685865,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark><Placemark><name>Faixa 2</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-57.271905,-9.678318,0
+              -57.270964,-9.670772,0
+              -57.202396,-9.650800,0
+              -57.203335,-9.658347,0
+              -57.271905,-9.678318,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark><Placemark><name>Faixa 3</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-57.270964,-9.670772,0
+              -57.270024,-9.663225,0
+              -57.201457,-9.643253,0
+              -57.202396,-9.650800,0
+              -57.270964,-9.670772,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark><Placemark><name>Faixa 4</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-57.270024,-9.663225,0
+              -57.269084,-9.655678,0
+              -57.200518,-9.635706,0
+              -57.201457,-9.643253,0
+              -57.270024,-9.663225,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark><Placemark><name>Faixa 5</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-57.269084,-9.655678,0
+              -57.268143,-9.648132,0
+              -57.199579,-9.628160,0
+              -57.200518,-9.635706,0
+              -57.269084,-9.655678,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark></Document></kml>

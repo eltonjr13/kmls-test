@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><Placemark><name>Fazenda Rio da Prata</name><Polygon><outerBoundaryIs><LinearRing><coordinates>-51.270964,-9.670772,0
+              -51.270024,-9.663225,0
+              -51.201457,-9.643253,0
+              -51.202396,-9.650800,0
+              -51.270964,-9.670772,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark></Document></kml>
